@@ -7,7 +7,7 @@
 </div>
 <div align="center">
   <a href="https://github.com/sponsors/Jibrinpaul67">
-    <img src="https://img.shields.io/badge/Sponsor%20on-GitHub-ea4aaa?logo=github" alt="Sponsor Jibrinpaul67 on GitHub" />
+ 
   </a>
 </div>
 
