@@ -29,7 +29,7 @@
 
 <div align="center">
 <p>  
-  <img src="./profile-card-clean.svg" width="400" height="440" alt="Minimal terminal profile card" />
+  <img src="./profile-card-clean.svg" width="400" height="400" alt="Minimal terminal profile card" />
 </p>
 </div>
 </div>
