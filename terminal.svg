@@ -20,7 +20,7 @@
   <circle cx="52" cy="22" r="6" fill="#ff7a18"/>
   <circle cx="74" cy="22" r="6" fill="#00ffa3"/>
   <text x="986" y="28" text-anchor="end" font-family="'JetBrains Mono',monospace" font-size="12"
-        fill="#4d6a7a" letter-spacing="2">operator@dev-whale ~ zsh</text>
+        fill="#4d6a7a" letter-spacing="2">operator@jibrinpaul67 ~ zsh</text>
 
   <g font-family="'JetBrains Mono',monospace" font-size="16">
     <text x="28" y="78" fill="#00ffa3">$ whoami</text>
