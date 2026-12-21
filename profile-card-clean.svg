@@ -92,14 +92,5 @@
   </text>
   </g>
 
-
-  <!-- Footer -->
-  <path d="M54 713h732" stroke="#343b46"/>
-
-  <text x="54" y="754" fill="#8b949e"
-        font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16">
-   Obsessed with building whatever I need
-  </text>
-
-  <rect x="54" y="790" width="732" height="3" rx="1.5" fill="url(#accent)"/>
+  <rect x="54" y="700" width="732" height="3" rx="1.5" fill="url(#accent)"/>
 </svg>
